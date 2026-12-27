@@ -1,0 +1,1618 @@
+[
+{
+"id": 1,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "In the ratio 60 : 40 representing the width to height of an image, what are the numbers 60 and 40 called?",
+"options": [
+"Terms of the ratio",
+"Factors of the ratio",
+"Multipliers",
+"Proportions"
+],
+"answer": "Terms of the ratio",
+"explanation": "A ratio is written in the form a : b to compare two quantities. The numbers in the ratio, such as 60 and 40 in 60 : 40, are called the terms of the ratio. This definition is clearly explained on Page 3 (textbook page 161) of the NCERT Chapter 7 PDF.",
+"page_number": "3"
+},
+{
+"id": 2,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "What is the ratio of 20 cm to 50 cm in its simplest form?",
+"options": [
+"2 : 5",
+"5 : 2",
+"20 : 50",
+"1 : 5"
+],
+"answer": "2 : 5",
+"explanation": "Both quantities are already in the same unit (cm), so the ratio is 20 : 50. The Highest Common Factor (HCF) of 20 and 50 is 10, and dividing both terms by 10 gives 2 : 5. This problem appears on Page 1 of the Level 1 Worksheet PDF and uses the concept on Page 3 of the NCERT Chapter 7 PDF.",
+"page_number": "1"
+},
+{
+"id": 3,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "To reduce a ratio to its simplest form, both terms of the ratio should be divided by their:",
+"options": [
+"Highest Common Factor (HCF)",
+"Least Common Multiple (LCM)",
+"Sum of the terms",
+"Difference of the terms"
+],
+"answer": "Highest Common Factor (HCF)",
+"explanation": "A ratio is in its simplest form when its two terms have no common factor other than 1. We can reduce any ratio to its simplest form by dividing both terms by their Highest Common Factor (HCF). This rule is given on Page 3 (textbook page 161) of the NCERT Chapter 7 PDF.",
+"page_number": "3"
+},
+{
+"id": 4,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Reduce the ratio 36 : 48 to its simplest form.",
+"options": [
+"3 : 4",
+"4 : 3",
+"6 : 8",
+"9 : 12"
+],
+"answer": "3 : 4",
+"explanation": "To simplify 36 : 48, we first find the HCF of 36 and 48, which is 12. Dividing both 36 and 48 by 12 gives 3 and 4 respectively, so the simplest form is 3 : 4. This question is included on Page 1 of the Level 1 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 5,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Which of the following ratios is equivalent to 3 : 5?",
+"options": [
+"9 : 15",
+"6 : 15",
+"9 : 10",
+"5 : 3"
+],
+"answer": "9 : 15",
+"explanation": "Equivalent ratios are obtained by multiplying or dividing both terms of a ratio by the same non-zero number. Multiplying both terms of 3 : 5 by 3 gives (3 × 3) : (5 × 3) = 9 : 15. This concept is covered on Page 7 (page 182) of the reference Chapter 7 PDF and Page 1 of the Level 1 Worksheet PDF.",
+"page_number": "7"
+},
+{
+"id": 6,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Which symbol is written between two ratios a : b and c : d to indicate that they are in proportion?",
+"options": [
+"::",
+"+",
+"÷",
+"≠"
+],
+"answer": "::",
+"explanation": "When two ratios are equal in their simplest forms, we say that the ratios are in proportion or proportional. We use the '::' symbol between them, written as a : b :: c : d. This notation is introduced on Page 4 (textbook page 162) of the NCERT Chapter 7 PDF.",
+"page_number": "4"
+},
+{
+"id": 7,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "An image of width 60 mm and height 40 mm is resized to a width of 30 mm and height of 20 mm. Why do the two images look similar?",
+"options": [
+"Both width and height changed by the same multiplicative factor of 1/2",
+"Both width and height decreased by 30 mm",
+"The difference between width and height is 20 mm",
+"Both images are squares"
+],
+"answer": "Both width and height changed by the same multiplicative factor of 1/2",
+"explanation": "Comparing the two images, 30 is half of 60 and 20 is half of 40. Since both the width and height changed by the same multiplicative factor of 1/2, the changes are proportional and the images appear similar. This example is discussed on Page 2 (textbook page 160) of the NCERT Chapter 7 PDF.",
+"page_number": "2"
+},
+{
+"id": 8,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Fill in the blank to make the ratios proportional: 8 : 12 :: 16 : ___",
+"options": [
+"24",
+"20",
+"18",
+"32"
+],
+"answer": "24",
+"explanation": "In the given proportion, the first term changes from 8 to 16, which is a multiplication factor of 16 ÷ 8 = 2. To keep the ratios proportional, the second term 12 must also be multiplied by 2, giving 12 × 2 = 24. This problem is from Page 1 of the Level 1 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 9,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "The ratio of boys to girls in a class is 2 : 3. If there are 10 boys, how many girls are there?",
+"options": [
+"15",
+"12",
+"20",
+"6"
+],
+"answer": "15",
+"explanation": "The proportion can be modelled as 2 : 3 :: 10 : x. Since 2 increases to 10 by a factor of 5 (10 ÷ 2 = 5), the number of girls must also be multiplied by 5, which gives 3 × 5 = 15 girls. This question appears on Page 1 of the Level 1 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 10,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "According to the unit conversion reference table, 1 millilitre (mL) is equal to:",
+"options": [
+"1 cubic centimetre (cc)",
+"10 cubic centimetres (cc)",
+"100 cubic centimetres (cc)",
+"1,000 cubic centimetres (cc)"
+],
+"answer": "1 cubic centimetre (cc)",
+"explanation": "In standard volume conversions, 1 millilitre (mL) is exactly equal to 1 cubic centimetre (cc), and 1 litre equals 1,000 mL or 1,000 cc. This conversion is listed under Unit Conversions on Page 18 (textbook page 176) of the NCERT Chapter 7 PDF.",
+"page_number": "18"
+},
+{
+"id": 11,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Identify the situation that shows direct proportion.",
+"options": [
+"The cost of apples increases as more apples are bought at a fixed price per kg.",
+"The time taken to finish a task decreases as more workers are added.",
+"The perimeter of a square increases when the side length is increased by adding a fixed number.",
+"The difference between two numbers remains the same when both are increased equally."
+],
+"answer": "The cost of apples increases as more apples are bought at a fixed price per kg.",
+"explanation": "When apples are bought at a fixed price per kg, the total cost increases by the same constant multiplying factor as the weight of apples bought. The other situations involve inverse relationships or additive changes rather than direct proportion. This question is on Page 1 of the Level 1 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 12,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Anagh mixes 600 mL of orange juice with 900 mL of apple juice to make a fruit drink. What is the ratio of orange juice to apple juice in its simplest form?",
+"options": [
+"2 : 3",
+"3 : 2",
+"6 : 9",
+"1 : 3"
+],
+"answer": "2 : 3",
+"explanation": "The ratio of orange juice to apple juice is 600 : 900. Dividing both terms by their HCF of 300 gives 600 ÷ 300 = 2 and 900 ÷ 300 = 3, resulting in the simplest form 2 : 3. This problem is found on Page 18 (textbook page 176) and answered on Page 27 of the NCERT Chapter 7 PDF.",
+"page_number": "18"
+},
+{
+"id": 13,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "If two ratios a : b and c : d are proportional (a : b :: c : d), which of the following equations is always true by cross multiplication?",
+"options": [
+"ad = bc",
+"ab = cd",
+"ac = bd",
+"a + d = b + c"
+],
+"answer": "ad = bc",
+"explanation": "When two ratios a : b and c : d are proportional, a/b = c/d. Multiplying both sides by ab gives ad = bc, which is known as the cross multiplication of terms. This property is derived on Page 10 (textbook page 168) of the NCERT Chapter 7 PDF.",
+"page_number": "10"
+},
+{
+"id": 14,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question_type": "assertion_reason",
+"question": "Assertion (A): The ratio 3 m : 50 cm is equal to 6 : 1.\nReason (R): To compare quantities in a ratio, both must be converted into the same unit.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "To form a valid ratio, both quantities must be in the same unit, so Reason (R) is true. Converting 3 m to 300 cm gives the ratio 300 : 50, which simplifies by dividing by 50 to 6 : 1, making Assertion (A) true as well. Therefore, R correctly explains A. This question appears on Page 38 (page 213) of the reference Chapter 7 PDF.",
+"page_number": "38"
+},
+{
+"id": 15,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question_type": "assertion_reason",
+"question": "Assertion (A): When distance is measured in metres instead of kilometres, the numerical value of distance increases.\nReason (R): One kilometre is equal to 1000 metres.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "Since 1 kilometre equals 1,000 metres, converting a distance from kilometres to metres requires multiplying the value by 1,000, which increases the numerical value. Both Assertion (A) and Reason (R) are true, and R is the correct explanation of A. This question is on Page 39 (page 214) of the reference Chapter 7 PDF.",
+"page_number": "39"
+},
+{
+"id": 16,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Which of the following statements of proportion is TRUE?",
+"options": [
+"21 : 6 :: 35 : 10",
+"8 : 3 :: 24 : 6",
+"7 : 12 :: 12 : 7",
+"12 : 18 :: 28 : 12"
+],
+"answer": "21 : 6 :: 35 : 10",
+"explanation": "Reducing 21 : 6 by dividing both terms by their HCF (3) gives 7 : 2. Reducing 35 : 10 by dividing both terms by their HCF (5) also gives 7 : 2. Because both ratios reduce to the same simplest form (and 21 × 10 = 6 × 35 = 210), 21 : 6 :: 35 : 10 is true. This problem is on Page 7 (textbook page 165) of the NCERT Chapter 7 PDF.",
+"page_number": "7"
+},
+{
+"id": 17,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Find the missing number in the ratio 20 : ___ so that it is proportional to 18 : 24.",
+"options": [
+"80/3",
+"26",
+"60/4",
+"30"
+],
+"answer": "80/3",
+"explanation": "First, simplify 18 : 24 by dividing both terms by 6 to get 3 : 4. Setting up the proportion 3 : 4 :: 20 : x and cross-multiplying gives 3 × x = 4 × 20 = 80, so x = 80/3. This problem is on Page 7 (textbook page 165) and its answer is on Page 23 of the NCERT Chapter 7 PDF.",
+"page_number": "7"
+},
+{
+"id": 18,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "When Neelima was 3 years old, her mother's age was 10 times her age. What will be the ratio of Neelima's age to her mother's age in its simplest form when Neelima is 12 years old?",
+"options": [
+"4 : 13",
+"1 : 10",
+"12 : 30",
+"3 : 10"
+],
+"answer": "4 : 13",
+"explanation": "When Neelima was 3, her mother was 3 × 10 = 30 years old. Nine years later, when Neelima is 12, her mother is 30 + 9 = 39 years old. The ratio of their ages becomes 12 : 39, which reduces by dividing by 3 to 4 : 13. This example is on Page 6 (textbook page 164) of the NCERT Chapter 7 PDF.",
+"page_number": "6"
+},
+{
+"id": 19,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "If ₹4,500 is divided into two parts in the ratio 2 : 3, what are the two parts?",
+"options": [
+"₹1,800 and ₹2,700",
+"₹1,500 and ₹3,000",
+"₹2,000 and ₹2,500",
+"₹900 and ₹3,600"
+],
+"answer": "₹1,800 and ₹2,700",
+"explanation": "To divide ₹4,500 in the ratio 2 : 3, the total number of equal parts is 2 + 3 = 5. Each part equals 4,500 ÷ 5 = ₹900. Thus, the first part is 2 × 900 = ₹1,800 and the second part is 3 × 900 = ₹2,700. This question is on Page 17 (textbook page 175) of the NCERT Chapter 7 PDF.",
+"page_number": "17"
+},
+{
+"id": 20,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Nitin built a wall 60 ft in length using 3 bags of cement, while Hari built a wall 40 ft in length using 2 bags of cement. Which statement is correct about the strength of the walls?",
+"options": [
+"Both walls are equally strong because the length-to-cement ratio for both is 20 : 1",
+"Nitin's wall is stronger because he used 3 bags of cement",
+"Hari's wall is stronger because his wall is shorter",
+"Nitin's wall is weaker because his wall is longer"
+],
+"answer": "Both walls are equally strong because the length-to-cement ratio for both is 20 : 1",
+"explanation": "Comparing the ratio of wall length to bags of cement, Nitin's ratio is 60 : 3 = 20 : 1 and Hari's ratio is 40 : 2 = 20 : 1. Since both ratios are proportional, the walls have the same cement concentration per foot and are equally strong. This example is on Page 5 (textbook page 163) of the NCERT Chapter 7 PDF.",
+"page_number": "5"
+},
+{
+"id": 21,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Manjunath usually mixes 15 mL of coffee decoction with 35 mL of milk to make regular filter coffee. If he mixes 24 mL of coffee decoction with 56 mL of milk, how does this coffee compare to the regular coffee?",
+"options": [
+"It has the same strength as regular coffee",
+"It is stronger than regular coffee",
+"It is lighter than regular coffee",
+"It contains twice as much milk per mL of coffee"
+],
+"answer": "It has the same strength as regular coffee",
+"explanation": "The regular coffee ratio of decoction to milk is 15 : 35, which simplifies to 3 : 7. The new mixture has a ratio of 24 : 56, which also simplifies to 3 : 7 when divided by 8. Since the ratios are proportional, the coffee has the same strength as regular coffee. This table activity is on Pages 6–7 (textbook pages 164–165) of the NCERT Chapter 7 PDF.",
+"page_number": "7"
+},
+{
+"id": 22,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "In Āryabhaṭa's Rule of Three (Trairāśika) represented by pramāṇa : phala :: ichchhā : ichchhāphala, how is the unknown quantity (ichchhāphala) found?",
+"options": [
+"(phala × ichchhā) ÷ pramāṇa",
+"(pramāṇa × phala) ÷ ichchhā",
+"(pramāṇa × ichchhā) ÷ phala",
+"(phala + ichchhā) ÷ pramāṇa"
+],
+"answer": "(phala × ichchhā) ÷ pramāṇa",
+"explanation": "Āryabhaṭa stated the Rule of Three as: 'Multiply the phala by the ichchhā and divide the resulting product by the pramāṇa.' In algebraic notation where a : b :: c : d, this gives d = (b × c) / a. This historical method is explained on Pages 10–11 (textbook pages 168–169) of the NCERT Chapter 7 PDF.",
+"page_number": "10"
+},
+{
+"id": 23,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A car travels 90 km in 150 minutes. If it continues at the same speed, what distance will it cover in 4 hours?",
+"options": [
+"144 km",
+"120 km",
+"160 km",
+"135 km"
+],
+"answer": "144 km",
+"explanation": "First convert 4 hours into minutes so both times use the same unit: 4 × 60 = 240 minutes. Modeling the proportion as 150 : 90 :: 240 : x gives x = (240 × 90) ÷ 150 = 144 km. This worked example is on Page 11 (textbook page 169) of the NCERT Chapter 7 PDF.",
+"page_number": "11"
+},
+{
+"id": 24,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A farmer in Himachal Pradesh sells a 200 g packet of tea for ₹200, while an estate in Meghalaya sells a 1 kg packet of tea for ₹800. Which tea is more expensive, and what is its cost per kilogram?",
+"options": [
+"Himachal Pradesh tea at ₹1,000 per kg",
+"Meghalaya tea at ₹800 per kg",
+"Himachal Pradesh tea at ₹800 per kg",
+"Both teas cost ₹1,000 per kg"
+],
+"answer": "Himachal Pradesh tea at ₹1,000 per kg",
+"explanation": "Since 200 g is 1/5 of 1 kg (1,000 g), 1 kg of Himachal Pradesh tea costs 200 × 5 = ₹1,000. Comparing the price for the same 1 kg weight, ₹1,000 is greater than Meghalaya's ₹800, so Himachal Pradesh tea is more expensive. This example is on Pages 11–12 (textbook pages 169–170) of the NCERT Chapter 7 PDF.",
+"page_number": "12"
+},
+{
+"id": 25,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "In a repeating brick wall pattern, each block contains 9 grey bricks and 6 coloured bricks. What is the ratio of grey bricks to coloured bricks in its simplest form?",
+"options": [
+"3 : 2",
+"2 : 3",
+"9 : 6",
+"4 : 3"
+],
+"answer": "3 : 2",
+"explanation": "In one repeating block of the wall pattern, there are 9 grey bricks and 6 coloured bricks, giving a ratio of 9 : 6. Dividing both terms by their HCF of 3 yields 3 : 2 in the simplest form. This question is on Page 8 (textbook page 166) and solved on Page 25 of the NCERT Chapter 7 PDF.",
+"page_number": "25"
+},
+{
+"id": 26,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Prashanti invested ₹75,000 and Bhuvan invested ₹25,000 in a food cart business. They gained a profit of ₹4,000 and shared it in the ratio of their investments. What is Prashanti's share of the profit?",
+"options": [
+"₹3,000",
+"₹1,000",
+"₹2,000",
+"₹3,500"
+],
+"answer": "₹3,000",
+"explanation": "The ratio of their investments is 75,000 : 25,000, which simplifies to 3 : 1. Dividing the ₹4,000 profit into 3 + 1 = 4 equal parts gives ₹1,000 per part. Therefore, Prashanti's share is 3 × 1,000 = ₹3,000. This solved example is on Page 16 (textbook page 174) of the NCERT Chapter 7 PDF.",
+"page_number": "16"
+},
+{
+"id": 27,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Blue and yellow paints are mixed in the ratio 3 : 5 to produce 40 mL of green paint. If 20 mL of yellow paint is added to this mixture, what is the new ratio of blue to yellow paint?",
+"options": [
+"1 : 3",
+"3 : 7",
+"3 : 9",
+"1 : 4"
+],
+"answer": "1 : 3",
+"explanation": "In 40 mL of green paint (ratio 3 : 5, total 8 parts), blue paint is (3/8) × 40 = 15 mL and yellow paint is (5/8) × 40 = 25 mL. After adding 20 mL of yellow, yellow becomes 25 + 20 = 45 mL. The new ratio of blue to yellow is 15 : 45 = 1 : 3. This problem is on Page 17 (textbook page 175) and answered on Page 27 of the NCERT Chapter 7 PDF.",
+"page_number": "17"
+},
+{
+"id": 28,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A bag contains red, blue, and green marbles in the ratio 3 : 4 : 5. If there are 60 marbles in total, how many green marbles are in the bag?",
+"options": [
+"25",
+"20",
+"15",
+"30"
+],
+"answer": "25",
+"explanation": "The total number of parts in the ratio 3 : 4 : 5 is 3 + 4 + 5 = 12. Each part represents 60 ÷ 12 = 5 marbles. Since green marbles account for 5 parts, the number of green marbles is 5 × 5 = 25. This question is on Page 1 of the Level 2 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 29,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "During a cold wave, the temperature in a hill station rises from 32°F to 41°F. What is the increase in temperature in degrees Celsius (°C)?",
+"options": [
+"5°C",
+"9°C",
+"4.5°C",
+"10°C"
+],
+"answer": "5°C",
+"explanation": "Using the formula Celsius = (5/9) × (Fahrenheit − 32), 32°F equals (5/9) × (32 − 32) = 0°C, and 41°F equals (5/9) × (41 − 32) = (5/9) × 9 = 5°C. Therefore, the temperature increase is 5°C − 0°C = 5°C. This problem is on Page 30 (page 205) of the reference Chapter 7 PDF.",
+"page_number": "30"
+},
+{
+"id": 30,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A tap takes 15 seconds to fill a 500 mL mug of water. How much time does the same tap take to fill a bucket of 10-litre capacity?",
+"options": [
+"5 minutes",
+"3 minutes",
+"10 minutes",
+"4 minutes"
+],
+"answer": "5 minutes",
+"explanation": "Since 1 litre = 1,000 mL, a 10-litre bucket has a capacity of 10,000 mL. Dividing 10,000 mL by 500 mL shows it takes 20 mugs to fill the bucket. At 15 seconds per mug, the total time is 20 × 15 = 300 seconds, which is 300 ÷ 60 = 5 minutes. This question is on Page 19 (textbook page 177) and answered on Page 29 of the NCERT Chapter 7 PDF.",
+"page_number": "19"
+},
+{
+"id": 31,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "The masses of equal volumes of gold and water are in the ratio 37 : 2. If 1 litre of water has a mass of 1 kg, what is the mass of 1 litre of gold?",
+"options": [
+"18.5 kg",
+"37 kg",
+"19.5 kg",
+"74 kg"
+],
+"answer": "18.5 kg",
+"explanation": "Let the mass of 1 litre of gold be x kg. Since the volumes are equal, we form the proportion 37 : 2 :: x : 1. By cross multiplication, 2x = 37 × 1, so x = 37 ÷ 2 = 18.5 kg. This problem is on Page 19 (textbook page 177) and solved on Page 29 of the NCERT Chapter 7 PDF.",
+"page_number": "19"
+},
+{
+"id": 32,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Given that 12 inches make 1 foot, what will be the area of a rectangle that is 5 feet long and 2 feet wide in square inches?",
+"options": [
+"1,440 square inches",
+"120 square inches",
+"1,200 square inches",
+"144 square inches"
+],
+"answer": "1,440 square inches",
+"explanation": "Converting the dimensions to inches using 1 foot = 12 inches gives a length of 5 × 12 = 60 inches and a width of 2 × 12 = 24 inches. The area is 60 × 24 = 1,440 square inches. This MCQ is on Page 35 (page 210) of the reference Chapter 7 PDF.",
+"page_number": "35"
+},
+{
+"id": 33,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question_type": "assertion_reason",
+"question": "Assertion (A): If the number of workers is doubled, the time taken to complete the same work becomes half.\nReason (R): Time taken to complete a fixed amount of work is directly proportional to the number of workers.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "A is true, R is false.",
+"explanation": "When more workers do the same task, the time required decreases—doubling the workers halves the time, so Assertion (A) is true. However, because one quantity increases while the other decreases, time is not directly proportional to the number of workers, making Reason (R) false. This question is on Page 39 (page 214) of the reference Chapter 7 PDF.",
+"page_number": "39"
+},
+{
+"id": 34,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question_type": "assertion_reason",
+"question": "Assertion (A): If two quantities are in the ratio 4 : 5, and both are multiplied by the same non-zero number, the ratio remains unchanged.\nReason (R): Additive changes usually do not preserve proportionality.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, but R is not the correct explanation of A.",
+"explanation": "Multiplying both terms of a ratio by the same non-zero factor produces an equivalent ratio with the same simplest form, so Assertion (A) is true. Reason (R) is also true because adding the same number changes the ratio. However, R does not explain why multiplicative scaling preserves the ratio. This question is on Page 39 (page 214) of the reference Chapter 7 PDF.",
+"page_number": "39"
+},
+{
+"id": 35,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question_type": "assertion_reason",
+"question": "Assertion (A): The ratio 1 hour : 30 minutes is equal to 1 : 2.\nReason (R): 30 minutes is equal to half an hour.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "A is false, R is true.",
+"explanation": "Converting 1 hour to 60 minutes gives the ratio 60 : 30, which simplifies to 2 : 1, not 1 : 2, so Assertion (A) is false. Since 30 minutes is indeed half of 60 minutes (half an hour), Reason (R) is true. This question appears on Page 39 (page 214) of the reference Chapter 7 PDF.",
+"page_number": "39"
+},
+{
+"id": 36,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "Puneeth's father rode from Lucknow to Kanpur in 2 hours at a speed of 50 km/h. Why CANNOT the time taken to reach Kanpur at a speed of 75 km/h be found using the proportion 50 : 2 :: 75 : x?",
+"options": [
+"Because travel time decreases when speed increases, so speed and time are not directly proportional",
+"Because speed is measured in km/h while time is measured in hours",
+"Because 75 is not a whole-number multiple of 50",
+"Because the Rule of Three only works for distance and weight"
+],
+"answer": "Because travel time decreases when speed increases, so speed and time are not directly proportional",
+"explanation": "In a direct proportion solved by the Rule of Three, both quantities change by the same multiplying factor in the same direction. Here, increasing the speed reduces the travel time for the same distance, so it cannot be modelled as 50 : 2 :: 75 : x. This critical concept is explained on Page 13 (textbook page 171) of the NCERT Chapter 7 PDF.",
+"page_number": "13"
+},
+{
+"id": 37,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "Last year, 3 buses carried a total of 162 students and teachers for a school trip and all buses were full. This year there are 204 students and teachers. How many buses will be needed, and how many seats will remain vacant?",
+"options": [
+"4 buses, with 12 seats remaining vacant",
+"4 buses, with 10 seats remaining vacant",
+"3 buses, with 0 seats remaining vacant",
+"5 buses, with 66 seats remaining vacant"
+],
+"answer": "4 buses, with 12 seats remaining vacant",
+"explanation": "The capacity of 1 bus is 162 ÷ 3 = 54 people. For 204 people, 204 ÷ 54 gives 34/9 (approx 3.78), so 4 whole buses are needed. Four buses provide 4 × 54 = 216 seats, leaving 216 − 204 = 12 vacant seats. This problem is on Page 18 (textbook page 176) and solved on Page 28 of the NCERT Chapter 7 PDF.",
+"page_number": "28"
+},
+{
+"id": 38,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "Campus A covers an area of 2.5 square kilometres with 48,000 students, while Campus B covers an area of 180 hectares with 36,000 students. Which campus is more crowded? (1 hectare = 10,000 sq. m; 1 sq. km = 1,000,000 sq. m)",
+"options": [
+"Campus B, because it has 20,000 students per sq. km compared to 19,200 in Campus A",
+"Campus A, because it has more students in total",
+"Campus A, because its area of 2.5 sq. km is larger",
+"Both campuses are equally crowded"
+],
+"answer": "Campus B, because it has 20,000 students per sq. km compared to 19,200 in Campus A",
+"explanation": "First convert areas to the same unit: 1 sq. km = 100 hectares, so Campus B's 180 hectares = 1.8 sq. km. Campus A has 48,000 ÷ 2.5 = 19,200 students per sq. km, whereas Campus B has 36,000 ÷ 1.8 = 20,000 students per sq. km. Thus, Campus B is more crowded. This problem is on Page 31 (page 206) of the reference Chapter 7 PDF.",
+"page_number": "31"
+},
+{
+"id": 39,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "In an ancient problem from Līlāvatī, if 2 1/2 palas of saffron cost 3/7 niskas, what quantity of saffron can be bought for 9 niskas?",
+"options": [
+"52.5 palas",
+"45 palas",
+"21.5 palas",
+"63 palas"
+],
+"answer": "52.5 palas",
+"explanation": "Writing 2 1/2 as 5/2 palas, the proportion is (5/2) : (3/7) :: x : 9. Using the Rule of Three, x = ((5/2) × 9) ÷ (3/7) = (45/2) × (7/3) = 15 × 7 ÷ 2 = 105/2 = 52.5 palas. This problem appears on Pages 18–19 (textbook pages 176–177) and is answered on Page 28 of the NCERT Chapter 7 PDF.",
+"page_number": "19"
+},
+{
+"id": 40,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A mixture of 40 kg contains sand and cement in the ratio 3 : 1. How much cement should be added to the mixture to make the ratio of sand to cement 5 : 2?",
+"options": [
+"2 kg",
+"4 kg",
+"5 kg",
+"12 kg"
+],
+"answer": "2 kg",
+"explanation": "In the 40 kg mixture, sand is (3/4) × 40 = 30 kg and cement is (1/4) × 40 = 10 kg. Since only cement is added, sand stays 30 kg, giving 5 : 2 :: 30 : c, so c = (2/5) × 30 = 12 kg of cement needed. Thus, 12 − 10 = 2 kg of cement must be added. This worked example is on Pages 16–17 (textbook pages 174–175) of the NCERT Chapter 7 PDF.",
+"page_number": "17"
+},
+{
+"id": 41,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "One bucket of orange paint is made by mixing red and yellow paints in the ratio 3 : 5. If another full bucket of yellow paint (equal in volume to the original bucket) is added to this mixture, what is the ratio of red paint to yellow paint in the new mixture?",
+"options": [
+"3 : 13",
+"3 : 6",
+"3 : 8",
+"6 : 13"
+],
+"answer": "3 : 13",
+"explanation": "In the original bucket, red paint is 3/(3+5) = 3/8 of the bucket and yellow paint is 5/8 of the bucket. Adding 1 full bucket of yellow paint increases the yellow quantity to 5/8 + 1 = 13/8. Therefore, the new ratio of red to yellow is (3/8) : (13/8) = 3 : 13. This problem is on Page 17 (textbook page 175) and solved on Page 27 of the NCERT Chapter 7 PDF.",
+"page_number": "27"
+},
+{
+"id": 42,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A mason needs to build outer and inner walls for a house with a total wall length of 108 feet. If building a 10-foot wall requires approximately 1,450 bricks (assuming constant height and thickness), how many bricks are needed to build the house?",
+"options": [
+"15,660 bricks",
+"14,500 bricks",
+"15,080 bricks",
+"16,200 bricks"
+],
+"answer": "15,660 bricks",
+"explanation": "The ratio of wall length to bricks is 10 : 1,450. Setting up the proportion 10 : 1,450 :: 108 : x gives x = (1,450 × 108) ÷ 10 = 145 × 108 = 15,660 bricks. This problem is on Pages 12–13 (textbook pages 170–171) and solved on Page 26 of the NCERT Chapter 7 PDF.",
+"page_number": "26"
+},
+{
+"id": 43,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A farmer applies 10 tonnes of cow manure per acre of land. Approximately how many kilograms of manure should he buy for a plot measuring 200 ft by 500 ft? (1 acre = 43,560 sq. ft; 1 tonne = 1,000 kg)",
+"options": [
+"22,956.8 kg",
+"10,000 kg",
+"43,560 kg",
+"20,000 kg"
+],
+"answer": "22,956.8 kg",
+"explanation": "The plot's area is 200 × 500 = 100,000 sq. ft, and 10 tonnes = 10,000 kg. Using the proportion x : 100,000 :: 10,000 : 43,560, we get x = (100,000 × 10,000) ÷ 43,560 ≈ 22,956.8 kg. This problem is on Page 19 (textbook page 177) and solved on Page 29 of the NCERT Chapter 7 PDF.",
+"page_number": "29"
+},
+{
+"id": 44,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A ₹10 coin of mass 7.74 g is made of copper and nickel mixed in a 3 : 1 ratio. If copper costs ₹906 per kg and nickel costs ₹1,341 per kg, what is the approximate total cost of these metals in one ₹10 coin?",
+"options": [
+"₹7.85",
+"₹5.26",
+"₹2.59",
+"₹8.45"
+],
+"answer": "₹7.85",
+"explanation": "In 7.74 g (ratio 3 : 1), copper is (3/4) × 7.74 = 5.805 g (0.005805 kg) and nickel is (1/4) × 7.74 = 1.935 g (0.001935 kg). The cost of copper is 0.005805 × 906 ≈ ₹5.26 and nickel is 0.001935 × 1,341 ≈ ₹2.59, giving a total of ₹5.26 + ₹2.59 = ₹7.85. This problem is on Page 19 (textbook page 177) and answered on Page 30 of the NCERT Chapter 7 PDF.",
+"page_number": "30"
+},
+{
+"id": 45,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "Three tile designs use costly coloured tiles in the following ratios (coloured tiles : total tiles): Design A is 4 : 9, Design B is 5 : 8, and Design C is 10 : 18. Which design is the most economical?",
+"options": [
+"Design A",
+"Design B",
+"Design C",
+"Designs A and C are equally economical"
+],
+"answer": "Design A",
+"explanation": "Comparing the fraction of costly coloured tiles to total tiles: Design A is 4/9, Design C is 10/18 = 5/9, and Design B is 5/8. Converting to a common denominator of 72 gives 32/72 for A, 40/72 for C, and 45/72 for B. Since 4/9 is the smallest fraction, Design A uses the fewest costly tiles and is most economical. This problem appears on Pages 1–2 of the Level 3 Worksheet PDF and Solved Example 5 of the reference Chapter 7 PDF.",
+"page_number": "2"
+},
+{
+"id": 46,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "The ratio of two numbers is 7 : 11. When 5 is added to both numbers, the ratio becomes 2 : 3. What are the original numbers?",
+"options": [
+"35 and 55",
+"14 and 22",
+"21 and 33",
+"28 and 44"
+],
+"answer": "35 and 55",
+"explanation": "Let the original numbers be 7k and 11k. Adding 5 to both gives (7k + 5) : (11k + 5) = 2 : 3. By cross multiplication, 3(7k + 5) = 2(11k + 5), which gives 21k + 15 = 22k + 10, so k = 5. Hence the original numbers are 7 × 5 = 35 and 11 × 5 = 55. This problem is on Page 1 of the Level 3 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 47,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A mixture contains A, B, and C in the ratio 2 : 3 : 5, and the total volume is 110 mL. Some amount of the mixture is removed and replaced with pure A, so that the new ratio becomes 3 : 3 : 5. How much mixture was removed?",
+"options": [
+"10 mL",
+"11 mL",
+"20 mL",
+"15 mL"
+],
+"answer": "10 mL",
+"explanation": "Initially, 110 mL in ratio 2 : 3 : 5 contains 22 mL of A, 33 mL of B, and 55 mL of C. After replacing the removed mixture with pure A, the total volume is still 110 mL in ratio 3 : 3 : 5 (11 parts), meaning B is now 30 mL. Since 33 − 30 = 3 mL of B was removed and B makes up 3/10 of the mixture, the amount removed is 3 ÷ (3/10) = 10 mL. This question is on Page 2 of the Level 3 Worksheet PDF.",
+"page_number": "2"
+},
+{
+"id": 48,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question_type": "assertion_reason",
+"question": "Assertion (A): Temperature conversions between Celsius and Fahrenheit do not form a proportional relationship.\nReason (R): The conversion formula Fahrenheit = (9/5) × Celsius + 32 involves an added constant rather than only a single constant multiplier.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "Two quantities are proportional only when one is a fixed constant multiple of the other. Because converting between Celsius and Fahrenheit includes adding or subtracting 32, the relationship is not proportional. Thus, both Assertion (A) and Reason (R) are true, and R correctly explains A. This concept is explained on Page 28 (page 203) of the reference Chapter 7 PDF and Page 8 of the PPT PDF.",
+"page_number": "28"
+},
+{
+"id": 49,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question_type": "assertion_reason",
+"question": "Assertion (A): If Rectangle B has the same shape as Rectangle A and its length is twice that of Rectangle A, then the area of Rectangle B is twice the area of Rectangle A.\nReason (R): For two rectangles to be similar (same shape), both length and breadth must be multiplied by the same factor.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "A is false, R is true.",
+"explanation": "For Rectangle B to have the same shape as Rectangle A, both its length and breadth must be multiplied by 2, so Reason (R) is true. However, doubling both length and breadth multiplies the area by 2 × 2 = 4 times, not twice, making Assertion (A) false. This concept is tested in Question 4 on Pages 37–38 (pages 212–213) of the reference Chapter 7 PDF.",
+"page_number": "37"
+},
+{
+"id": 50,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question_type": "assertion_reason",
+"question": "Assertion (A): When a portion of a uniform mixture of liquids A, B, and C is removed, the ratio of B to C in the remaining mixture stays unchanged.\nReason (R): Removing a part of a uniform mixture reduces all components by the same multiplicative factor.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "Because a uniform mixture is evenly blended, removing any portion decreases the amounts of A, B, and C by the exact same fraction (multiplicative factor), making Reason (R) true. Changing both terms of a ratio by the same multiplicative factor preserves the ratio, so Assertion (A) is true and R is its correct explanation. This concept is explored in Question 10 on Page 2 of the Level 3 Worksheet PDF.",
+"page_number": "2"
+},
+{
+"id": 51,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "One pencil is 15 cm long and another pencil is 0.16 m long. Which pencil is longer?",
+"options": [
+"The 0.16 m pencil",
+"The 15 cm pencil",
+"Both pencils have the exact same length",
+"They cannot be compared"
+],
+"answer": "The 0.16 m pencil",
+"explanation": "Before comparing two lengths, they must be converted to the same unit. Since 1 m = 100 cm, 0.16 m equals 0.16 × 100 = 16 cm. Comparing 16 cm and 15 cm shows that the 0.16 m pencil is longer. This recall question is on Page 3 (page 178) of the reference Chapter 7 PDF.",
+"page_number": "3"
+},
+{
+"id": 52,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Image B has a width of 40 mm and a height of 20 mm. What is the ratio of its width to height in the simplest form?",
+"options": [
+"2 : 1",
+"1 : 2",
+"4 : 2",
+"20 : 1"
+],
+"answer": "2 : 1",
+"explanation": "The ratio of width to height of Image B is 40 : 20. Dividing both terms by their Highest Common Factor (HCF) of 20 gives 40 ÷ 20 = 2 and 20 ÷ 20 = 1. Thus, the simplest form is 2 : 1. This example is given on Page 3 (textbook page 161) of the NCERT Chapter 7 PDF.",
+"page_number": "3"
+},
+{
+"id": 53,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "A bag contains 20 blue balls and 36 red balls. What is the ratio of red balls to blue balls in its simplest form?",
+"options": [
+"9 : 5",
+"5 : 9",
+"2 : 3",
+"9 : 4"
+],
+"answer": "9 : 5",
+"explanation": "Keeping the requested order of red balls to blue balls, the ratio is 36 : 20. The HCF of 36 and 20 is 4, and dividing both terms by 4 gives 36 ÷ 4 = 9 and 20 ÷ 4 = 5, resulting in 9 : 5. This MCQ is on Page 35 (page 210) of the reference Chapter 7 PDF.",
+"page_number": "35"
+},
+{
+"id": 54,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "If 4 books cost ₹48, what is the cost of 9 books?",
+"options": [
+"₹108",
+"₹432",
+"₹192",
+"₹156"
+],
+"answer": "₹108",
+"explanation": "The cost of books is directly proportional to the number of books. Setting up the proportion 4 : 48 :: 9 : x gives x = (48 × 9) ÷ 4 = 12 × 9 = ₹108. This multiple-choice question appears on Page 35 (page 210) of the reference Chapter 7 PDF.",
+"page_number": "35"
+},
+{
+"id": 55,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "When 12 counters are divided equally between two partners, what is the ratio of the counters each gets in its simplest form?",
+"options": [
+"1 : 1",
+"6 : 6",
+"1 : 2",
+"2 : 1"
+],
+"answer": "1 : 1",
+"explanation": "Dividing 12 counters equally between two people gives 6 counters to each person, so the ratio is 6 : 6. Dividing both terms by their HCF of 6 reduces the ratio to 1 : 1 in its simplest form. This activity is on Page 14 (textbook page 172) of the NCERT Chapter 7 PDF.",
+"page_number": "14"
+},
+{
+"id": 56,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "Write the simplest form of the ratio of width to height of a rectangle of dimensions 60 mm and 40 mm.",
+"options": [
+"3 : 2",
+"2 : 3",
+"6 : 4",
+"30 : 20"
+],
+"answer": "3 : 2",
+"explanation": "The ratio of width to height is 60 : 40. Finding the HCF of 60 and 40 gives 20, and dividing both terms by 20 produces 60 ÷ 20 = 3 and 40 ÷ 20 = 2, which is 3 : 2. This question is on Page 1 of the Level 1 Worksheet PDF and Page 3 of the NCERT Chapter 7 PDF.",
+"page_number": "1"
+},
+{
+"id": 57,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "A juice mixture contains water and syrup in the ratio 1 : 4. If there are 8 glasses of syrup, how many glasses of water are there?",
+"options": [
+"2 glasses",
+"4 glasses",
+"16 glasses",
+"32 glasses"
+],
+"answer": "2 glasses",
+"explanation": "Using the ratio of water to syrup as 1 : 4, we set up the proportion 1 : 4 :: w : 8. Since the amount of syrup increases from 4 to 8 by a factor of 2, the water also multiplies by 2, giving 1 × 2 = 2 glasses. This question is on Page 1 of the Level 1 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 58,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "To make soft idlis, you need to mix rice and urad dal in the ratio 2 : 1. If you need 6 cups of this mixture, how many cups of rice and urad dal will you need?",
+"options": [
+"4 cups of rice and 2 cups of urad dal",
+"2 cups of rice and 4 cups of urad dal",
+"3 cups of rice and 3 cups of urad dal",
+"5 cups of rice and 1 cup of urad dal"
+],
+"answer": "4 cups of rice and 2 cups of urad dal",
+"explanation": "The total number of equal parts in the ratio 2 : 1 is 2 + 1 = 3. Dividing 6 cups by 3 gives 2 cups per part. Therefore, rice needed is 2 × 2 = 4 cups and urad dal needed is 1 × 2 = 2 cups. This problem is on Page 17 (textbook page 175) and answered on Page 27 of the NCERT Chapter 7 PDF.",
+"page_number": "17"
+},
+{
+"id": 59,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "In a school, there are 5 teachers and 170 students. What is the ratio of teachers to students in its simplest form?",
+"options": [
+"1 : 34",
+"1 : 35",
+"5 : 170",
+"34 : 1"
+],
+"answer": "1 : 34",
+"explanation": "The ratio of teachers to students is 5 : 170. Dividing both terms by their HCF of 5 gives 5 ÷ 5 = 1 and 170 ÷ 5 = 34, so the simplest form is 1 : 34. This example is presented on Page 5 (textbook page 163) of the NCERT Chapter 7 PDF.",
+"page_number": "5"
+},
+{
+"id": 60,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "According to standard area conversions, 1 hectare is equal to how many square metres?",
+"options": [
+"10,000 square metres",
+"1,000 square metres",
+"43,560 square metres",
+"100 square metres"
+],
+"answer": "10,000 square metres",
+"explanation": "In the area unit conversions table, 1 hectare is defined as 10,000 square metres (and is also approximately equal to 2.471 acres). This conversion fact is listed on Page 18 (textbook page 176) of the NCERT Chapter 7 PDF and Page 27 (page 202) of the reference Chapter 7 PDF.",
+"page_number": "18"
+},
+{
+"id": 61,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "A group of students mixes blue and yellow paint in the ratio 2 : 3 to paint a mural. If they use 10 litres of blue paint, how much yellow paint is needed?",
+"options": [
+"15 litres",
+"12 litres",
+"20 litres",
+"6 litres"
+],
+"answer": "15 litres",
+"explanation": "The proportion of blue to yellow paint is 2 : 3 :: 10 : y. Since blue paint increases from 2 to 10 by a multiplication factor of 5, the yellow paint must also be multiplied by 5, giving 3 × 5 = 15 litres. This question is from Case Study 1 on Page 1 of the Case Study Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 62,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "A school prepares khichdi for the mid-day meal using rice and lentils in the ratio 5 : 2. How many kilograms of lentils are needed for 15 kg of rice?",
+"options": [
+"6 kg",
+"5 kg",
+"7.5 kg",
+"10 kg"
+],
+"answer": "6 kg",
+"explanation": "Modeling the problem as 5 : 2 :: 15 : x, the quantity of rice increases from 5 kg to 15 kg by a factor of 15 ÷ 5 = 3. Multiplying the lentils term by the same factor gives 2 × 3 = 6 kg of lentils. This question is from Case Study 2 on Page 2 of the Case Study Worksheet PDF.",
+"page_number": "2"
+},
+{
+"id": 63,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question": "During a community relief drive, rice and pulses are distributed in the ratio 5 : 3. If a family receives 10 kg of rice, how many kilograms of pulses should they receive?",
+"options": [
+"6 kg",
+"5 kg",
+"8 kg",
+"15 kg"
+],
+"answer": "6 kg",
+"explanation": "The ratio of rice to pulses is 5 : 3. Setting up the proportion 5 : 3 :: 10 : p shows that 5 is multiplied by 2 to get 10 kg of rice. Multiplying 3 by the same factor of 2 gives 3 × 2 = 6 kg of pulses. This Value-based Question appears on Pages 39–40 (pages 214–215) of the reference Chapter 7 PDF.",
+"page_number": "40"
+},
+{
+"id": 64,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question_type": "assertion_reason",
+"question": "Assertion (A): The ratio 2 : 5 is not the same as the ratio 5 : 2.\nReason (R): The order of terms in a ratio is important because a : b represents a/b while b : a represents b/a.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "Reversing the order of terms in a ratio changes the relationship between the quantities, so 2 : 5 is not equal to 5 : 2, making Assertion (A) true. Reason (R) is also true because a : b equals a/b whereas b : a equals b/a, which explains why the order matters. This concept is highlighted on Page 5 (page 180) and Page 33 (page 208) of the reference Chapter 7 PDF.",
+"page_number": "5"
+},
+{
+"id": 65,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "easy",
+"question_type": "assertion_reason",
+"question": "Assertion (A): Adding the same positive number to both the length and width of a non-square rectangle changes its shape.\nReason (R): Additive changes usually do not preserve proportionality between two unequal quantities.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "For example, adding 2 to both sides of a 6 × 4 rectangle (ratio 3 : 2) produces an 8 × 6 rectangle (ratio 4 : 3), which changes its shape, so Assertion (A) is true. Reason (R) is also true and directly explains A because proportionality requires multiplying by a constant factor rather than adding a constant amount. This concept is shown on Page 5 of the PPT PDF and Page 5 (page 180) of the reference Chapter 7 PDF.",
+"page_number": "5"
+},
+{
+"id": 66,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Which pair of ratios reduces to the same simplest form of 2 : 3 and is therefore proportional?",
+"options": [
+"18 : 27 and 24 : 36",
+"14 : 21 and 6 : 12",
+"16 : 6 and 40 : 18",
+"5 : 9 and 20 : 30"
+],
+"answer": "18 : 27 and 24 : 36",
+"explanation": "Dividing both terms of 18 : 27 by their HCF of 9 gives 2 : 3. Similarly, dividing both terms of 24 : 36 by their HCF of 12 also gives 2 : 3. Since both ratios reduce to the exact same simplest form, 18 : 27 and 24 : 36 are proportional. This problem is on Page 1 of the Level 2 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 67,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Which of the following ratios is proportional to 14 : 21?",
+"options": [
+"6 : 9",
+"6 : 12",
+"2 : 7",
+"28 : 35"
+],
+"answer": "6 : 9",
+"explanation": "Dividing both terms of 14 : 21 by their HCF of 7 gives the simplest form 2 : 3. Among the choices, dividing 6 : 9 by 3 also gives 2 : 3 (or multiplying 14 : 21 by the fraction 3/7 yields 6 : 9). Hence, 6 : 9 is proportional to 14 : 21. This worked example is on Page 6 (textbook page 164) of the NCERT Chapter 7 PDF.",
+"page_number": "6"
+},
+{
+"id": 68,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Kesang made 6 glasses of lemonade and added 10 spoons of sugar. To make 18 more glasses of lemonade with the same sweetness, how many spoons of sugar should she add?",
+"options": [
+"30 spoons",
+"22 spoons",
+"28 spoons",
+"36 spoons"
+],
+"answer": "30 spoons",
+"explanation": "To keep the same sweetness, the ratio of glasses of lemonade to spoons of sugar must remain proportional: 6 : 10 :: 18 : x. Since 6 increases to 18 by a factor of 18 ÷ 6 = 3, the sugar must also increase by a factor of 3, giving 10 × 3 = 30 spoons. This example is on Pages 4–5 (textbook pages 162–163) of the NCERT Chapter 7 PDF.",
+"page_number": "4"
+},
+{
+"id": 69,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Image A has a width of 60 mm and height of 40 mm, while similar Image D has a width of 90 mm and height of 60 mm. By what factor should we multiply the ratio 60 : 40 to get 90 : 60?",
+"options": [
+"3/2",
+"2/3",
+"2",
+"1/2"
+],
+"answer": "3/2",
+"explanation": "To find the multiplicative factor of change from 60 : 40 to 90 : 60, divide the new dimensions by the original dimensions: 90 ÷ 60 = 3/2 and 60 ÷ 40 = 3/2. Since both terms are multiplied by 3/2 (or 1.5), the images are proportional and similar. This question is on Page 3 (textbook page 161) of the NCERT Chapter 7 PDF.",
+"page_number": "3"
+},
+{
+"id": 70,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "For the mid-day meal in a school with 120 students, the cook usually makes 15 kg of rice. On a rainy day, only 80 students came to school. How many kilograms of rice should the cook make so that food is not wasted?",
+"options": [
+"10 kg",
+"12 kg",
+"8 kg",
+"7.5 kg"
+],
+"answer": "10 kg",
+"explanation": "Setting up the proportion of students to rice gives 120 : 15 :: 80 : x. The factor of change in the number of students is 80 ÷ 120 = 2/3. Multiplying the weight of rice by the same factor gives 15 × (2/3) = 10 kg. This example is on Page 9 (textbook page 167) of the NCERT Chapter 7 PDF.",
+"page_number": "9"
+},
+{
+"id": 71,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "If you share 42 counters between two people in the ratio 4 : 3, how many counters does each person get?",
+"options": [
+"24 and 18",
+"28 and 14",
+"21 and 21",
+"26 and 16"
+],
+"answer": "24 and 18",
+"explanation": "To share 42 in the ratio 4 : 3, divide 42 into 4 + 3 = 7 equal groups. Each group has 42 ÷ 7 = 6 counters. Multiplying the number of groups by 6 gives 4 × 6 = 24 counters for the first person and 3 × 6 = 18 counters for the second person. This example is on Pages 15–16 (textbook pages 173–174) of the NCERT Chapter 7 PDF.",
+"page_number": "15"
+},
+{
+"id": 72,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "In a science lab, acid and water are mixed in the ratio 1 : 5 to make a solution. In a bottle that has 240 mL of the solution, how much acid and water does it contain?",
+"options": [
+"40 mL of acid and 200 mL of water",
+"48 mL of acid and 192 mL of water",
+"30 mL of acid and 210 mL of water",
+"60 mL of acid and 180 mL of water"
+],
+"answer": "40 mL of acid and 200 mL of water",
+"explanation": "The total number of parts in the ratio 1 : 5 is 1 + 5 = 6. Dividing 240 mL by 6 gives 40 mL per part. Thus, the solution contains 1 × 40 = 40 mL of acid and 5 × 40 = 200 mL of water. This question is on Page 17 (textbook page 175) and answered on Page 26 of the NCERT Chapter 7 PDF.",
+"page_number": "17"
+},
+{
+"id": 73,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "The Earth travels approximately 940 million kilometres around the Sun in a year (52 weeks). Approximately how many kilometres will it travel in a week?",
+"options": [
+"18,076,923 km",
+"19,583,333 km",
+"15,666,667 km",
+"21,363,636 km"
+],
+"answer": "18,076,923 km",
+"explanation": "Since 940 million km = 940,000,000 km and 1 year has 52 weeks, we set up the proportion 940,000,000 : 52 :: x : 1. Dividing 940,000,000 by 52 gives approximately 18,076,923 km per week. This problem is on Page 12 (textbook page 170) and solved on Page 26 of the NCERT Chapter 7 PDF.",
+"page_number": "26"
+},
+{
+"id": 74,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A painter uses 3 litres of paint for 18 square metres of wall. How much paint is needed for 30 square metres?",
+"options": [
+"5 litres",
+"6 litres",
+"4.5 litres",
+"9 litres"
+],
+"answer": "5 litres",
+"explanation": "The amount of paint is proportional to the area covered: 3 : 18 :: x : 30. Using cross multiplication, 18 × x = 3 × 30 = 90, so x = 90 ÷ 18 = 5 litres. This question appears on Page 1 of the Level 2 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 75,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A printer can print 100 pages in 4 minutes. How many pages will be printed in 45 minutes at the same constant rate?",
+"options": [
+"1,125 pages",
+"1,025 pages",
+"1,200 pages",
+"900 pages"
+],
+"answer": "1,125 pages",
+"explanation": "Maintaining the order of pages to time gives the proportion 100 : 4 :: x : 45. The time is multiplied by a factor of 45/4, so the number of pages is 100 × (45/4) = 25 × 45 = 1,125 pages. This solved example is on Page 13 (page 188) of the reference Chapter 7 PDF.",
+"page_number": "13"
+},
+{
+"id": 76,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "In a long brick wall pattern, each repeating block contains 16 grey bricks and 12 coloured bricks. What is the ratio of grey bricks to coloured bricks in its simplest form?",
+"options": [
+"4 : 3",
+"3 : 4",
+"8 : 6",
+"16 : 12"
+],
+"answer": "4 : 3",
+"explanation": "In one repeating block of this wall pattern, the ratio of grey bricks to coloured bricks is 16 : 12. Dividing both terms by their HCF of 4 simplifies the ratio to 4 : 3. This problem is shown in part (b) on Page 8 (textbook page 166) and answered on Page 25 of the NCERT Chapter 7 PDF.",
+"page_number": "25"
+},
+{
+"id": 77,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A bank gives ₹5 interest for every ₹100 you deposit for a year. What amount should you deposit to get ₹500 as interest in a year?",
+"options": [
+"₹10,000",
+"₹5,000",
+"₹2,500",
+"₹20,000"
+],
+"answer": "₹10,000",
+"explanation": "The ratio of interest to deposit is 5 : 100, which simplifies to 1 : 20. Setting up the proportion 1 : 20 :: 500 : x shows the interest increases by a factor of 500, so the deposit must be 20 × 500 = ₹10,000. This solved example is on Pages 10–11 (pages 185–186) of the reference Chapter 7 PDF.",
+"page_number": "10"
+},
+{
+"id": 78,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A generator consumes 7.5 litres of diesel in 5 hours of continuous operation. How much diesel will it consume in 16 hours if the rate of consumption remains constant?",
+"options": [
+"24 litres",
+"22.5 litres",
+"25 litres",
+"18 litres"
+],
+"answer": "24 litres",
+"explanation": "Since the fuel consumption rate is constant, we set up the proportion 7.5 : 5 :: f : 16. By cross multiplication and applying the Rule of Three, f = (7.5 × 16) ÷ 5 = 1.5 × 16 = 24 litres. This solved example is on Page 18 (page 193) of the reference Chapter 7 PDF.",
+"page_number": "18"
+},
+{
+"id": 79,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A device downloads 1.5 GB of data in 10 minutes at a constant speed. How much data will it download in 1 hour 20 minutes?",
+"options": [
+"12 GB",
+"10.5 GB",
+"15 GB",
+"9 GB"
+],
+"answer": "12 GB",
+"explanation": "First convert 1 hour 20 minutes into minutes: 60 + 20 = 80 minutes. Modeling the proportion as 1.5 : 10 :: x : 80 shows that time increases by a factor of 80 ÷ 10 = 8, so the downloaded data is 1.5 × 8 = 12 GB. This exercise question is on Page 19 (page 194) of the reference Chapter 7 PDF.",
+"page_number": "19"
+},
+{
+"id": 80,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A map scale is 1 : 50,000. If the distance between two places on the map is 4 cm, what is the actual distance between them?",
+"options": [
+"2 km",
+"20 km",
+"0.2 km",
+"200 km"
+],
+"answer": "2 km",
+"explanation": "Using the map scale proportion 1 : 50,000 :: 4 : d, the actual distance in centimetres is d = 4 × 50,000 = 200,000 cm. Converting to metres gives 200,000 ÷ 100 = 2,000 m, which equals 2,000 ÷ 1,000 = 2 km. This problem is on Page 1 of the Level 3 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 81,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "A chemical solution needs to be heated to 40°C before use. Using the formula Fahrenheit = (9/5) × Celsius + 32, what is this temperature in degrees Fahrenheit?",
+"options": [
+"104°F",
+"72°F",
+"98.6°F",
+"112°F"
+],
+"answer": "104°F",
+"explanation": "Substituting 40°C into the formula gives Fahrenheit = (9/5) × 40 + 32. Simplifying (9/5) × 40 yields 9 × 8 = 72, and adding 32 gives 72 + 32 = 104°F. This worked example is on Pages 29–30 (pages 204–205) of the reference Chapter 7 PDF.",
+"page_number": "30"
+},
+{
+"id": 82,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question": "Given the proportion p : q :: r : s, which of the following relations is NOT always valid?",
+"options": [
+"p/s = q/r",
+"ps = qr",
+"p/q = r/s",
+"p/r = q/s"
+],
+"answer": "p/s = q/r",
+"explanation": "If p : q :: r : s, then p/q = r/s, which by cross multiplication gives ps = qr and dividing both sides by rs gives p/r = q/s. However, p/s = q/r cross-multiplies to pr = qs, which is not generally true. This MCQ appears on Page 35 (page 210) of the reference Chapter 7 PDF.",
+"page_number": "35"
+},
+{
+"id": 83,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question_type": "assertion_reason",
+"question": "Assertion (A): Rectangular logos with side ratios 64 : 40 and 32 : 20 are proportional to each other, whereas a logo with side ratio 48 : 36 is not proportional to them.\nReason (R): Both 64 : 40 and 32 : 20 reduce to the simplest form 8 : 5, whereas 48 : 36 reduces to 4 : 3.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "Dividing 64 : 40 by 8 gives 8 : 5, and dividing 32 : 20 by 4 also gives 8 : 5, whereas dividing 48 : 36 by 12 gives 4 : 3. Because two ratios are proportional only when they share the same simplest form, both Assertion (A) and Reason (R) are true, and R correctly explains A. This question is based on Exercise 7.1 Q5 on Page 16 (page 191) of the reference Chapter 7 PDF.",
+"page_number": "16"
+},
+{
+"id": 84,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question_type": "assertion_reason",
+"question": "Assertion (A): Mumbai (population 20 million, area 550 sq. km) is more crowded than Delhi (population 30 million, area 1,484 sq. km).\nReason (R): Mumbai has a greater total population than Delhi.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "A is true, R is false.",
+"explanation": "Population per sq. km in Mumbai is 20,000,000 ÷ 550 ≈ 36,364, while in Delhi it is 30,000,000 ÷ 1,484 ≈ 20,216, so Mumbai is indeed more crowded and Assertion (A) is true. However, Delhi's total population (30 million) is greater than Mumbai's (20 million), making Reason (R) false. This problem is on Page 18 (textbook page 176) and solved on Page 28 of the NCERT Chapter 7 PDF.",
+"page_number": "28"
+},
+{
+"id": 85,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "medium",
+"question_type": "assertion_reason",
+"question": "Assertion (A): Mixing blue and yellow paints in the ratio 4 : 6 produces the same shade of green as mixing them in the ratio 2 : 3.\nReason (R): A 25-litre mixture prepared in the blue-to-yellow ratio of 2 : 3 contains 15 litres of blue paint and 10 litres of yellow paint.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "A is true, R is false.",
+"explanation": "Reducing 4 : 6 by dividing both terms by 2 gives 2 : 3, so both mixtures have the same proportion and Assertion (A) is true. However, in 25 litres of a 2 : 3 blue-to-yellow mixture (5 parts total, 5 L per part), blue paint is 2 × 5 = 10 litres and yellow paint is 3 × 5 = 15 litres, making Reason (R) false. This scenario is from Case Study 1 on Page 1 of the Case Study Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 86,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A shop sells two juice mixtures: Mixture A (200 mL juice + 300 mL water) and Mixture B (300 mL juice + 600 mL water). Which mixture is more concentrated?",
+"options": [
+"Mixture A, because its juice-to-water ratio (2 : 3) has more juice per unit of water than Mixture B (1 : 2)",
+"Mixture B, because it contains 300 mL of juice compared to 200 mL in Mixture A",
+"Both mixtures have the same concentration",
+"Mixture B, because its total volume is larger"
+],
+"answer": "Mixture A, because its juice-to-water ratio (2 : 3) has more juice per unit of water than Mixture B (1 : 2)",
+"explanation": "In Mixture A, the juice-to-water ratio is 200 : 300 = 2 : 3 (so 2/5 of the mixture is juice). In Mixture B, the juice-to-water ratio is 300 : 600 = 1 : 2 (so 1/3 of the mixture is juice). Since 2/5 (6/15) is greater than 1/3 (5/15), Mixture A is more concentrated. This question is on Page 1 of the Level 3 Worksheet PDF.",
+"page_number": "1"
+},
+{
+"id": 87,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A laboratory technician must mix acid and water in the ratio 1 : 20, but by mistake mixes them in the ratio 3 : 40 to get a 2,150 mL solution. How much additional water must be added so the final mixture has the correct 1 : 20 ratio?",
+"options": [
+"1,000 mL",
+"500 mL",
+"1,500 mL",
+"2,000 mL"
+],
+"answer": "1,000 mL",
+"explanation": "In 2,150 mL mixed in ratio 3 : 40 (43 parts, 50 mL per part), there is 3 × 50 = 150 mL of acid and 40 × 50 = 2,000 mL of water. For 150 mL of acid to be in a 1 : 20 ratio, the total water required is 150 × 20 = 3,000 mL. Therefore, 3,000 − 2,000 = 1,000 mL of additional water must be added. This solved example is on Pages 22–23 (pages 197–198) of the reference Chapter 7 PDF.",
+"page_number": "23"
+},
+{
+"id": 88,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A sports drink is prepared by mixing fruit concentrate and water in the ratio 4 : 7 in a container. Later, one more container of water, equal in volume to the original mixture, is added to it. What is the ratio of fruit concentrate to water in the new mixture?",
+"options": [
+"2 : 9",
+"4 : 11",
+"4 : 8",
+"1 : 3"
+],
+"answer": "2 : 9",
+"explanation": "Representing the original mixture as 4 units of concentrate and 7 units of water gives a total container volume of 4 + 7 = 11 units. Adding one more container of pure water adds 11 units of water, increasing total water to 7 + 11 = 18 units while concentrate stays at 4 units. The new ratio is 4 : 18, which simplifies to 2 : 9. This solved example is on Pages 23–24 (pages 198–199) of the reference Chapter 7 PDF.",
+"page_number": "24"
+},
+{
+"id": 89,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "Team A of painters can paint 3/5 of a school building in 15 days. The time taken by Team A and Team B to complete the same work is in the ratio 5 : 3. How long would it take Team B to paint the entire building if it worked alone?",
+"options": [
+"15 days",
+"9 days",
+"20 days",
+"25 days"
+],
+"answer": "15 days",
+"explanation": "If Team A paints 3/5 of the building in 15 days, the time for Team A to paint the whole building is 15 × (5/3) = 25 days. Given that the ratio of time taken by Team A to Team B is 5 : 3, we set up 5 : 3 :: 25 : b, which gives b = (3 × 25) ÷ 5 = 15 days. This solved example is on Page 25 (page 200) of the reference Chapter 7 PDF.",
+"page_number": "25"
+},
+{
+"id": 90,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "Asha is 10 years old and her mother is 35 years old. After how many years will the ratio of Asha's age to her mother's age become 2 : 3?",
+"options": [
+"40 years",
+"25 years",
+"15 years",
+"30 years"
+],
+"answer": "40 years",
+"explanation": "Let the required number of years be x, making their future ages (10 + x) and (35 + x). Setting up (10 + x) : (35 + x) = 2 : 3 and cross-multiplying gives 3(10 + x) = 2(35 + x), or 30 + 3x = 70 + 2x. Solving for x yields x = 40 years (when their ages are 50 and 75). This solved example is on Page 24 (page 199) of the reference Chapter 7 PDF.",
+"page_number": "24"
+},
+{
+"id": 91,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "One acre of land costs ₹15,00,000. What is the approximate cost of 2,400 square feet of the same land? (1 acre = 43,560 sq. ft)",
+"options": [
+"₹82,645",
+"₹96,500",
+"₹75,000",
+"₹1,25,000"
+],
+"answer": "₹82,645",
+"explanation": "Since 1 acre equals 43,560 sq. ft, we form the proportion 43,560 : 15,00,000 :: 2,400 : x. Using cross multiplication, x = (2,400 × 15,00,000) ÷ 43,560 ≈ ₹82,645. This question is on Page 19 (textbook page 177) and answered on Page 29 of the NCERT Chapter 7 PDF.",
+"page_number": "29"
+},
+{
+"id": 92,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A tractor can plough the same area of a field 4 times faster than a pair of oxen. A pair of oxen takes 6 hours to plough an acre of land. How much time would it take the farmer to plough his 20-acre field using the tractor?",
+"options": [
+"30 hours",
+"120 hours",
+"15 hours",
+"45 hours"
+],
+"answer": "30 hours",
+"explanation": "Since the tractor is 4 times faster, the ratio of time taken by the tractor to the oxen is 1 : 4. Thus, the tractor takes 6 ÷ 4 = 1.5 hours to plough 1 acre. To plough a 20-acre field, the tractor requires 20 × 1.5 = 30 hours. This problem is on Page 19 (textbook page 177) and solved on Page 30 of the NCERT Chapter 7 PDF.",
+"page_number": "30"
+},
+{
+"id": 93,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "For a Holi celebration, Arpitha's family needs 3 kg of rice for every 10 guests, and printed invitations cost ₹550 for 100 invitations. If they decide to cook for 75 guests and 19 guests require printed invitations, how much rice and how much money for invitations are needed?",
+"options": [
+"22.5 kg of rice and ₹104.50",
+"25 kg of rice and ₹137.50",
+"22.5 kg of rice and ₹110.00",
+"27 kg of rice and ₹104.50"
+],
+"answer": "22.5 kg of rice and ₹104.50",
+"explanation": "For 75 guests, the rice required is (3 ÷ 10) × 75 = 22.5 kg. Since 100 invitations cost ₹550, each invitation costs ₹5.50, so 19 invitations cost 19 × 5.50 = ₹104.50. This Case Study problem is on Page 36 (page 211) of the reference Chapter 7 PDF.",
+"page_number": "36"
+},
+{
+"id": 94,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A construction company is paving a 2 km stretch of road using 50 tons of concrete. It is awarded a new project to pave a road 5 km long of the same width, with pavement thickness 1.2 times the previous project. How much concrete will be required?",
+"options": [
+"150 tons",
+"125 tons",
+"100 tons",
+"175 tons"
+],
+"answer": "150 tons",
+"explanation": "At the original thickness, increasing the length from 2 km to 5 km increases the concrete by a factor of 5/2, requiring 50 × (5/2) = 125 tons. Multiplying by the thickness factor of 1.2 gives 125 × 1.2 = 150 tons of concrete. This Competency-based Question is on Page 37 (page 212) of the reference Chapter 7 PDF.",
+"page_number": "37"
+},
+{
+"id": 95,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "The ratio of the number of boys to girls in a class is 3 : 5. After 8 more boys join the class, the ratio becomes 1 : 1. Find the original total number of students in the class.",
+"options": [
+"32 students",
+"24 students",
+"40 students",
+"16 students"
+],
+"answer": "32 students",
+"explanation": "Let the original numbers of boys and girls be 3k and 5k. When 8 boys join, the numbers become equal (ratio 1 : 1), so 3k + 8 = 5k, which yields 2k = 8 and k = 4. Thus, the original number of students was 3(4) + 5(4) = 12 + 20 = 32 students. This Competency-based Question is on Page 37 (page 212) of the reference Chapter 7 PDF.",
+"page_number": "37"
+},
+{
+"id": 96,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "Bus A travels from city X to city Y in 5 hours at a steady speed. Another bus B travels from city Y to city X and back to city Y in 8 hours at an average speed of 60 km/h. What is the speed of Bus A?",
+"options": [
+"48 km/h",
+"60 km/h",
+"50 km/h",
+"37.5 km/h"
+],
+"answer": "48 km/h",
+"explanation": "Bus B travels the round trip in 8 hours at 60 km/h, covering a total distance of 60 × 8 = 480 km. Therefore, the one-way distance between cities X and Y is 480 ÷ 2 = 240 km. Since Bus A covers 240 km in 5 hours, its speed is 240 ÷ 5 = 48 km/h. This Competency-based Question is on Page 38 (page 213) of the reference Chapter 7 PDF.",
+"page_number": "38"
+},
+{
+"id": 97,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question": "A hospital uses a disinfectant solution at the rate of 250 cc per ward per day across 18 wards. If the disinfectant is supplied in 5-litre cans, how much disinfectant is required for one day and how many cans should be purchased? (1 litre = 1,000 cc)",
+"options": [
+"4.5 litres, requiring 1 five-litre can",
+"4.5 litres, requiring 2 five-litre cans",
+"45 litres, requiring 9 five-litre cans",
+"3.6 litres, requiring 1 five-litre can"
+],
+"answer": "4.5 litres, requiring 1 five-litre can",
+"explanation": "For 18 wards, the total disinfectant needed per day is 18 × 250 = 4,500 cc. Since 1 litre = 1,000 cc, 4,500 cc equals 4,500 ÷ 1,000 = 4.5 litres. Because 4.5 litres fits within one 5-litre can, the hospital should purchase 1 can. This question is on Page 31 (page 206) of the reference Chapter 7 PDF.",
+"page_number": "31"
+},
+{
+"id": 98,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question_type": "assertion_reason",
+"question": "Assertion (A): A triangle with sides 16 units, 20 units, and 26 units is NOT similar to a triangle with sides 12 units, 16 units, and 20 units.\nReason (R): The ratios of their corresponding sides (16 : 12, 20 : 16, and 26 : 20) do not all simplify to the same constant factor.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "Checking the ratios of corresponding sides gives 16 : 12 = 4 : 3, 20 : 16 = 5 : 4, and 26 : 20 = 13 : 10, which are not equal, so Reason (R) is true. Because similar figures require all sides to change by the exact same multiplication factor, the triangles are not similar, making Assertion (A) true and R its correct explanation. This figure comparison is in Exercise 7.1 Q1(b) on Page 15 (page 190) of the reference Chapter 7 PDF.",
+"page_number": "15"
+},
+{
+"id": 99,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question_type": "assertion_reason",
+"question": "Assertion (A): If a cook uses rice and lentils in the ratio 2 : 1 instead of the original recipe ratio 5 : 2, the cook's mixture has a greater amount of lentils compared to rice.\nReason (R): Comparing the lentil-to-rice ratios, 1/2 is greater than 2/5.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "In the original 5 : 2 (rice : lentils) recipe, there are 2/5 = 0.4 units of lentils per unit of rice, whereas the cook's 2 : 1 mixture has 1/2 = 0.5 units of lentils per unit of rice. Since 1/2 > 2/5, the cook's mixture has relatively more lentils, making both A and R true and R the correct explanation of A. This problem is from Case Study 2 on Page 2 of the Case Study Worksheet PDF.",
+"page_number": "2"
+},
+{
+"id": 100,
+"subject": "Mathematics",
+"chapter": "Proportional Reasoning - 1-MCQ-v1",
+"difficulty": "hard",
+"question_type": "assertion_reason",
+"question": "Assertion (A): In a class where the ratio of boys to girls is 3 : 5, if the numbers of boys and girls both increase in the ratio 3 : 5, the ratio of boys to girls remains unchanged.\nReason (R): Increasing both quantities in the same ratio as the original ratio multiplies both terms by the same factor.",
+"options": [
+"Both A and R are true, and R is the correct explanation of A.",
+"Both A and R are true, but R is not the correct explanation of A.",
+"A is true, R is false.",
+"A is false, R is true."
+],
+"answer": "Both A and R are true, and R is the correct explanation of A.",
+"explanation": "If the original numbers are 3k boys and 5k girls and we add 3m boys and 5m girls (in the ratio 3 : 5), the new counts are 3(k + m) and 5(k + m), which keeps the ratio 3 : 5. Both terms are effectively multiplied by the same factor (k + m)/k, so both A and R are true and R correctly explains A. This question is based on Competency Q3(b) on Page 37 (page 212) of the reference Chapter 7 PDF.",
+"page_number": "37"
+}
+]
